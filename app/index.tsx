@@ -430,7 +430,7 @@ const PrivacyPage = ({ onBack }: { onBack: () => void }) => {
             <p className="mb-6 text-gray-600">We may update this policy to reflect changes in our practices. If we make significant changes, we will notify you through the Extension's update notes.</p>
 
             <h2 className="text-xl font-bold mt-10 mb-4 pb-2 border-b border-gray-100">6. Contact Us</h2>
-            <p className="mb-6 text-gray-600">If you have questions about this policy, please contact us at: <a href="mailto:ttian226@gmail.com" className="text-blue-600 hover:underline">ttian226@gmail.com</a></p>
+            <p className="mb-6 text-gray-600">If you have questions about this policy, please contact us at: <a href="https://github.com/ttian226/horizon-sprout-web/issues" className="text-blue-600 hover:underline">GitHub Issues</a></p>
           </div>
         ) : (
           <div className="animate-fade-in-up">
@@ -469,7 +469,7 @@ const PrivacyPage = ({ onBack }: { onBack: () => void }) => {
             <p className="mb-6 text-gray-600">我们可能会更新本政策以反映业务变化。如果有重大变更，我们将通过插件更新日志通知您。</p>
 
             <h2 className="text-xl font-bold mt-10 mb-4 pb-2 border-b border-gray-100">6. 联系我们</h2>
-            <p className="mb-6 text-gray-600">如果您对本政策有任何疑问，请联系我们：<a href="mailto:ttian226@gmail.com" className="text-blue-600 hover:underline">ttian226@gmail.com</a></p>
+            <p className="mb-6 text-gray-600">如果您对本政策有任何疑问，请联系我们：<a href="https://github.com/ttian226/horizon-sprout-web/issues" className="text-blue-600 hover:underline">GitHub Issues</a></p>
           </div>
         )}
 
@@ -581,7 +581,7 @@ const LandingPage = ({ onNavigateToPrivacy }: { onNavigateToPrivacy: () => void 
          </div>
          <div className="flex gap-6 text-sm text-gray-500">
             <a href="https://github.com/ttian226/horizon-sprout-web" target="_blank" rel="noopener noreferrer" className="hover:text-black">GitHub</a>
-            <a href="mailto:ttian226@gmail.com" className="hover:text-black">Email</a>
+            <a href="https://github.com/ttian226/horizon-sprout-web/issues" className="hover:text-black">Feedback</a>
             <button onClick={onNavigateToPrivacy} className="hover:text-black text-left">Privacy Policy</button>
          </div>
       </footer>
